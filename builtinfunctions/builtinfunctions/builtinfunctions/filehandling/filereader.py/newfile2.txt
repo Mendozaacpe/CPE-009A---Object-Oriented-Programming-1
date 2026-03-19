@@ -1,0 +1,7 @@
+
+def file():
+    file.read = open("newfile2.txt" , 'r')
+    data = file.read(12)
+    print(data)
+    file.close()
+    and also by the programmer of course. and also by the programmer of course. 
